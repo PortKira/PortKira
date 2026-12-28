@@ -1,0 +1,427 @@
+window.PORTKIRA = {
+  "games": [
+    {
+      "id": "bo1",
+      "title": "Black Ops I",
+      "short": "BO1",
+      "color": "#a78bfa",
+      "note": "Choose a menu for multiplayer, zombies, or offhost play. The BO1 Host Tool controls a zombies match that is already running."
+    },
+    {
+      "id": "bo2",
+      "title": "Black Ops II",
+      "short": "BO2",
+      "color": "#ff8a3d",
+      "note": "Zombies menus install together with the Belgium force host. Destiny requires Black Ops II 1.11."
+    },
+    {
+      "id": "bo3",
+      "title": "Black Ops III",
+      "short": "BO3",
+      "color": "#60a5fa",
+      "note": "PortKira sends one BO3 GSC script at a time, replacing the previous script."
+    },
+    {
+      "id": "bo4",
+      "title": "Black Ops IV",
+      "short": "BO4",
+      "color": "#3b9cff",
+      "note": "PortKira sends one BO4 GSC menu at a time with its injector."
+    },
+    {
+      "id": "gtav",
+      "title": "GTA V",
+      "short": "GTA V",
+      "color": "#4ade80",
+      "note": "Select one or more GTA V menus to load together."
+    },
+    {
+      "id": "fortnite",
+      "title": "Fortnite",
+      "short": "Fortnite",
+      "color": "#c084fc",
+      "note": "Select one or more Fortnite menus to load together."
+    },
+    {
+      "id": "mwr",
+      "title": "Modern Warfare Remastered",
+      "short": "MW Remastered",
+      "color": "#a3d977",
+      "note": "Modern Warfare Remastered multiplayer menu."
+    },
+    {
+      "id": "ww2",
+      "title": "Call of Duty: WWII",
+      "short": "WWII",
+      "color": "#dab570",
+      "note": "Call of Duty: WWII multiplayer. Requires game version 1.25."
+    }
+  ],
+  "menus": [
+    {
+      "game": "bo1",
+      "name": "EnCoRe",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-encore.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Exliation",
+      "mode": "Offhost",
+      "image": "assets/bo1-bo1-visuals.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Discarded",
+      "mode": "Zombies",
+      "image": "assets/bo1-discarded.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "EnCoRe",
+      "mode": "Zombies",
+      "image": "assets/bo1-encore.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "R3D_BO1_MP_ZM_109",
+      "mode": "Zombies",
+      "image": "assets/bo1-r3d-bo1-mp-zm-109.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "RevolutionReborn",
+      "mode": "Zombies",
+      "image": "assets/bo1-revolutionreborn.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "BAGUETTE 1.0 [Custom Game Launcher]",
+      "mode": "Offhost",
+      "image": "assets/bo2-bag-walls.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "BelgiumModz_ZM",
+      "mode": "Zombies",
+      "image": "assets/bo2-belgiummodz-zm.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "BLAZE",
+      "mode": "Multiplayer",
+      "image": "assets/bo2-blaze.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "Exliation",
+      "mode": "Offhost",
+      "image": "assets/bo2-bo2-visuals.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "Hells Vengeance v2",
+      "mode": "Zombies",
+      "image": "assets/bo2-deadops.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "Destiny",
+      "mode": "Multiplayer",
+      "image": "assets/bo2-destiny.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "Infractured",
+      "mode": "Offhost",
+      "image": "assets/bo2-infractured.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "JIGGY 4.5",
+      "mode": "Multiplayer",
+      "image": "assets/bo2-jiggy-4-5.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "PRIISXM1337",
+      "mode": "Zombies",
+      "image": "assets/bo2-priisxm1337-zombie.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "R3D BO2",
+      "mode": "Multiplayer",
+      "image": "assets/bo2-r3d-bo2-mp-zm-111.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "RTE",
+      "mode": "Offhost",
+      "image": "assets/bo2-rte.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "BAGUETTE 2.1 [Gamemode Loader]",
+      "mode": "Offhost",
+      "image": "assets/bo2-t6-xalb-updt-v15.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "BO3 Trainer 1.00",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-bo3-trainer-1-00.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "DayBreak [Unlock All]",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-daybreak.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Matrix 1.00",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-matrix-1-00.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Matrix 1.26",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-matrix-1-26.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Muzzman MP Menu",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-muzzman-mp-menu.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Revolution Reborn",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-revolution-reborn.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Synergy",
+      "mode": "Multiplayer",
+      "image": "assets/bo3-synergy.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "BO3 Trainer 1.00",
+      "mode": "Offhost",
+      "image": "assets/bo3-bo3-trainer-1-00.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "DayBreak [Unlock All]",
+      "mode": "Offhost",
+      "image": "assets/bo3-daybreak.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Infarcted",
+      "mode": "Offhost",
+      "image": "assets/bo3-infarcted.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "DayBreak [Unlock All]",
+      "mode": "Zombies",
+      "image": "assets/bo3-daybreak.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "EnCoRe V14.2",
+      "mode": "Zombies",
+      "image": "assets/bo3-encore-v14-2.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Frostbite",
+      "mode": "Zombies",
+      "image": "assets/bo3-frostbite.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Luna",
+      "mode": "Zombies",
+      "image": "assets/bo3-luna.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "MuzzMan",
+      "mode": "Zombies",
+      "image": "assets/bo3-muzzman.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Predecessor",
+      "mode": "Zombies",
+      "image": "assets/bo3-predecessor.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Purple Lake",
+      "mode": "Zombies",
+      "image": "assets/bo3-purple-lake.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "RedDotCity 1.33",
+      "mode": "Zombies",
+      "image": "assets/bo3-reddotcity-1-33.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Revolution Reborn",
+      "mode": "Zombies",
+      "image": "assets/bo3-revolution-reborn.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "SubVersion",
+      "mode": "Zombies",
+      "image": "assets/bo3-subversion.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Revolution Reborn",
+      "mode": "Campaign",
+      "image": "assets/bo3-revolution-reborn.webp"
+    },
+    {
+      "game": "bo4",
+      "name": "B33",
+      "mode": "Multiplayer",
+      "image": "assets/bo4-b33-bo4.webp"
+    },
+    {
+      "game": "bo4",
+      "name": "Atian",
+      "mode": "Multiplayer",
+      "image": "assets/bo4-blackops4-atianmenu-ps4-all-gm.webp"
+    },
+    {
+      "game": "bo4",
+      "name": "MAG Menu",
+      "mode": "Multiplayer",
+      "image": "assets/bo4-bo4-ps4-magmenu-mp.webp"
+    },
+    {
+      "game": "bo4",
+      "name": "Lucy",
+      "mode": "Zombies",
+      "image": "assets/bo4-bo4-lucy-menu-ps4-edition.webp"
+    },
+    {
+      "game": "bo4",
+      "name": "MAG Menu",
+      "mode": "Zombies",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "Crystalis",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "explosive_temp",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "Expulsion",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "gtav_mag_loader",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "LRS",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "Nova Protocol",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "Serendipity",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "ShadyModz",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "synapse",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "Velora",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "gtav",
+      "name": "WZSoftware",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "fortnite",
+      "name": "riddim_test",
+      "mode": "Menu",
+      "image": null
+    },
+    {
+      "game": "fortnite",
+      "name": "wedoitbetterfn",
+      "mode": "Menu",
+      "image": "assets/fortnite-wedoitbetterfn.webp"
+    },
+    {
+      "game": "fortnite",
+      "name": "weedware",
+      "mode": "Menu",
+      "image": "assets/fortnite-weedware.webp"
+    },
+    {
+      "game": "mwr",
+      "name": "MWR Multiplayer",
+      "mode": "Multiplayer",
+      "image": "assets/mwr-mwr.webp"
+    },
+    {
+      "game": "ww2",
+      "name": "Muzzan WW2 v3.0",
+      "mode": "Multiplayer",
+      "image": "assets/ww2-muzzan-ww2menu.webp"
+    }
+  ],
+  "download": {
+    "path": "downloads/PortKira-14.05-Windows.zip",
+    "size": "54.5 MB",
+    "sha256": "c51f33409f1f94c3e0799c03275d4b35d3e13e14250597149b9ee9c9aebf472f"
+  }
+};
