@@ -1,8 +1,8 @@
 # PortKira 14.05
 
-PortKira is a Windows tool for installing and managing menus on a jailbroken PS4. It supports Black Ops I, II, III and IV, GTA V, Fortnite, Modern Warfare Remastered, and Call of Duty: WWII.
+PortKira is a Windows tool for installing and managing menus on a jailbroken PS4. It supports Black Ops I, II, III and IV, GTA V, Fortnite, Modern Warfare Remastered, Call of Duty: WWII, and Rainbow Six Siege.
 
-[Download PortKira for Windows](downloads/PortKira-14.05-Windows.zip)
+[Download PortKira for Windows](https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip)
 
 ## Setup
 

@@ -12,7 +12,7 @@ window.PORTKIRA = {
       "title": "Black Ops II",
       "short": "BO2",
       "color": "#ff8a3d",
-      "note": "Zombies menus install together with the Belgium force host. Destiny requires Black Ops II 1.11."
+      "note": "Zombies menus install together with the Belgium force host. PRIISXM opens with L1 + R3, and its force host is L1 + D-pad up. Destiny requires Black Ops II 1.11."
     },
     {
       "id": "bo3",
@@ -55,6 +55,13 @@ window.PORTKIRA = {
       "short": "WWII",
       "color": "#dab570",
       "note": "Call of Duty: WWII multiplayer. Requires game version 1.25."
+    },
+    {
+      "id": "r6",
+      "title": "Rainbow Six Siege",
+      "short": "R6 Siege",
+      "color": "#d65cd6",
+      "note": "Rainbow Six Siege. SET installs WeDoItBetter R6 for the next game start."
     }
   ],
   "menus": [
@@ -204,6 +211,18 @@ window.PORTKIRA = {
     },
     {
       "game": "bo3",
+      "name": "Elite Mossy",
+      "mode": "Multiplayer",
+      "image": null
+    },
+    {
+      "game": "bo3",
+      "name": "EnCoRe V13.2",
+      "mode": "Multiplayer",
+      "image": null
+    },
+    {
+      "game": "bo3",
       "name": "Synergy",
       "mode": "Multiplayer",
       "image": "assets/bo3-synergy.webp"
@@ -231,6 +250,12 @@ window.PORTKIRA = {
       "name": "DayBreak [Unlock All]",
       "mode": "Zombies",
       "image": "assets/bo3-daybreak.webp"
+    },
+    {
+      "game": "bo3",
+      "name": "Devolution",
+      "mode": "Zombies",
+      "image": null
     },
     {
       "game": "bo3",
@@ -309,6 +334,12 @@ window.PORTKIRA = {
       "name": "MAG Menu",
       "mode": "Multiplayer",
       "image": "assets/bo4-bo4-ps4-magmenu-mp.webp"
+    },
+    {
+      "game": "bo4",
+      "name": "Abomination",
+      "mode": "Zombies",
+      "image": null
     },
     {
       "game": "bo4",
@@ -417,11 +448,17 @@ window.PORTKIRA = {
       "name": "Muzzan WW2 v3.0",
       "mode": "Multiplayer",
       "image": "assets/ww2-muzzan-ww2menu.webp"
+    },
+    {
+      "game": "r6",
+      "name": "WeDoItBetter R6",
+      "mode": "Menu",
+      "image": "assets/r6-wedoitbetterr6.webp"
     }
   ],
   "download": {
-    "path": "downloads/PortKira-14.05-Windows.zip",
-    "size": "80.2 MB",
-    "sha256": "c6692d1a24cd51a1525162a9b3bd0f296db313a90a036cdd1263645b5ed702da"
+    "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
+    "size": "139.4 MB",
+    "sha256": "13a0aa6aff1cd212e90fce4afeb4737c22590145e50e38490cfdf4f2c8787191"
   }
 };
