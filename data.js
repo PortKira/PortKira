@@ -26,7 +26,7 @@ window.PORTKIRA = {
       "title": "Black Ops IV",
       "short": "BO4",
       "color": "#3b9cff",
-      "note": "PortKira sends one BO4 GSC menu at a time with its injector."
+      "note": "PortKira sends one BO4 GSC menu at a time with its injector. Multiplayer also includes Project Orion and AllinOne."
     },
     {
       "id": "gtav",
@@ -337,6 +337,18 @@ window.PORTKIRA = {
     },
     {
       "game": "bo4",
+      "name": "Project Orion",
+      "mode": "Multiplayer",
+      "image": null
+    },
+    {
+      "game": "bo4",
+      "name": "AllinOne",
+      "mode": "Multiplayer",
+      "image": null
+    },
+    {
+      "game": "bo4",
       "name": "Abomination",
       "mode": "Zombies",
       "image": null
@@ -458,7 +470,7 @@ window.PORTKIRA = {
   ],
   "download": {
     "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
-    "size": "139.4 MB",
-    "sha256": "13a0aa6aff1cd212e90fce4afeb4737c22590145e50e38490cfdf4f2c8787191"
+    "size": "145.6 MB",
+    "sha256": "a6c48ad0b7e61bd2af9de4e36362971658d762deca1d4455026340b25aa94cde"
   }
 };
