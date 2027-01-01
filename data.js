@@ -612,6 +612,6 @@ window.PORTKIRA = {
   "download": {
     "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
     "size": "184.7 MB",
-    "sha256": "06cfa7502bd2ec3e7e9342053006d3f832d16a26856ae074171047485c7db813"
+    "sha256": "b4d63b51182692caea26d6550674104c5a5311ccf6a58738c0d5eb877a22d396"
   }
 };
