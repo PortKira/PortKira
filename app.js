@@ -99,9 +99,8 @@
     $("game-title").textContent = game.title;
     $("game-title").style.color = game.color;
     $("game-note").textContent = game.note;
-    const dinerBanner = active === "bo2" || active === "all";
-    $("diner-load").hidden = !dinerBanner;
-    $("diner-custom").hidden = !dinerBanner;
+    $("diner-load").hidden = true;
+    $("diner-custom").hidden = true;
 
     const filtered = menus.filter(menu => {
       const g = games.find(item => item.id === menu.game);
