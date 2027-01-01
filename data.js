@@ -5,7 +5,7 @@ window.PORTKIRA = {
       "title": "Black Ops I",
       "short": "BO1",
       "color": "#a78bfa",
-      "note": "Choose a menu for multiplayer, zombies, or offhost play. The BO1 Host Tool controls a zombies match that is already running."
+      "note": "Choose a menu for multiplayer, zombies, or offhost play. The BO1 Host Tool controls a zombies match that is already running. Multiplayer and zombies also include the newer Black Ops I menus."
     },
     {
       "id": "bo2",
@@ -102,6 +102,126 @@ window.PORTKIRA = {
       "image": "assets/bo1-revolutionreborn.webp"
     },
     {
+      "game": "bo1",
+      "name": "Aspirin v2",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-aspirin.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "AZZA",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-azza.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Century Package 2.1",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-centurypackage.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "iMCSx",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-imcsx.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Killhitman40 v3.4",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-killhitman40-v34.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Paradise 1.4",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-paradise.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Project Remastered",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-projectremastered.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Redemption Azza",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-redemption.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Rezurrection v3",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-rezurrection.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Teh1337",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-teh1337.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Veruca Azza",
+      "mode": "Multiplayer",
+      "image": "assets/bo1-veruca.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Chocos Zombie Menu",
+      "mode": "Zombies",
+      "image": "assets/bo1-chocos.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Devils Playground 1.2",
+      "mode": "Zombies",
+      "image": "assets/bo1-devilsplayground.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "GoPro Zombies",
+      "mode": "Zombies",
+      "image": "assets/bo1-gopro.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Killhitman40 v2.4",
+      "mode": "Zombies",
+      "image": "assets/bo1-killhitman40-v24.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Poiiison v1",
+      "mode": "Zombies",
+      "image": "assets/bo1-poiiison.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Rapture v2",
+      "mode": "Zombies",
+      "image": "assets/bo1-rapture.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "Roweys Zombie Patch",
+      "mode": "Zombies",
+      "image": "assets/bo1-roweys.webp"
+    },
+    {
+      "game": "bo1",
+      "name": "TEIR1plus2",
+      "mode": "Zombies",
+      "image": null
+    },
+    {
+      "game": "bo1",
+      "name": "XeRox v3",
+      "mode": "Zombies",
+      "image": "assets/bo1-xerox.webp"
+    },
+    {
       "game": "bo2",
       "name": "BAGUETTE 1.0 [Custom Game Launcher]",
       "mode": "Offhost",
@@ -117,13 +237,13 @@ window.PORTKIRA = {
       "game": "bo2",
       "name": "BelgiumModz Premium",
       "mode": "Multiplayer",
-      "image": null
+      "image": "assets/bo2-belgiummodz-premium.webp"
     },
     {
       "game": "bo2",
       "name": "Diner Tower",
       "mode": "Zombies",
-      "image": null
+      "image": "assets/bo2-diner-tower.webp"
     },
     {
       "game": "bo2",
@@ -488,7 +608,7 @@ window.PORTKIRA = {
   ],
   "download": {
     "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
-    "size": "155.6 MB",
-    "sha256": "6e9dc106f4c86b5308a1ab02852048369fd87a2977b6f87ae7d8f8c5b707785b"
+    "size": "184.6 MB",
+    "sha256": "332c28f72fb7730c38939c374ef391fcbac0518b6997b69efdd17dc2d7012ce5"
   }
 };
