@@ -12,7 +12,7 @@ window.PORTKIRA = {
       "title": "Black Ops II",
       "short": "BO2",
       "color": "#ff8a3d",
-      "note": "Zombies menus install together with the Belgium force host. PRIISXM opens with L1 + R3, and its force host is L1 + D-pad up. Destiny requires Black Ops II 1.11."
+      "note": "Zombies menus install together with the Belgium force host. PRIISXM opens with L1 + R3, and its force host is L1 + D-pad up. Destiny requires Black Ops II 1.11. Multiplayer also includes BelgiumModz Premium. Zombies also includes Diner Tower."
     },
     {
       "id": "bo3",
@@ -26,7 +26,7 @@ window.PORTKIRA = {
       "title": "Black Ops IV",
       "short": "BO4",
       "color": "#3b9cff",
-      "note": "PortKira sends one BO4 GSC menu at a time with its injector. Multiplayer also includes Project Orion and AllinOne."
+      "note": "PortKira sends one BO4 GSC menu at a time with its injector. Multiplayer also includes Project Orion, AllinOne, and Muzzan BO4."
     },
     {
       "id": "gtav",
@@ -112,6 +112,18 @@ window.PORTKIRA = {
       "name": "BelgiumModz_ZM",
       "mode": "Zombies",
       "image": "assets/bo2-belgiummodz-zm.webp"
+    },
+    {
+      "game": "bo2",
+      "name": "BelgiumModz Premium",
+      "mode": "Multiplayer",
+      "image": null
+    },
+    {
+      "game": "bo2",
+      "name": "Diner Tower",
+      "mode": "Zombies",
+      "image": null
     },
     {
       "game": "bo2",
@@ -349,6 +361,12 @@ window.PORTKIRA = {
     },
     {
       "game": "bo4",
+      "name": "Muzzan BO4",
+      "mode": "Multiplayer",
+      "image": "assets/bo4-muzzan-bo4.webp"
+    },
+    {
+      "game": "bo4",
       "name": "Abomination",
       "mode": "Zombies",
       "image": null
@@ -470,7 +488,7 @@ window.PORTKIRA = {
   ],
   "download": {
     "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
-    "size": "145.6 MB",
-    "sha256": "a6c48ad0b7e61bd2af9de4e36362971658d762deca1d4455026340b25aa94cde"
+    "size": "155.6 MB",
+    "sha256": "6e9dc106f4c86b5308a1ab02852048369fd87a2977b6f87ae7d8f8c5b707785b"
   }
 };
