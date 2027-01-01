@@ -75,6 +75,8 @@ h1 em { font-style: normal; color: var(--accent); }
 .catalog-bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; margin-bottom: 4px; border-top: 1px solid var(--line); margin-top: 8px; }
 .catalog-bar h3 { margin-bottom: 5px; color: var(--game, var(--text)); }
 .catalog-bar p { margin: 0; color: var(--muted); font-size: 14px; }
+.catalog-bar .diner-load { margin: 0 0 8px; color: #ff2d2d; font-weight: 800; font-size: 14px; line-height: 1.35; }
+.catalog-bar .diner-custom { margin: 8px 0 0; color: #ff2d2d; font-size: 14px; }
 .filter select { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 10px 32px 10px 12px; font-size: 14px; }
 .cards { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
 .card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
@@ -88,6 +90,9 @@ button.card-image:hover img { transform: scale(1.025); }
 .card-info { padding: 15px 16px 17px; border-top: 1px solid var(--line); }
 .card-info h4 { margin: 0 0 5px; font-size: 15px; line-height: 1.4; overflow-wrap: anywhere; }
 .card-info p { margin: 0; color: var(--muted); font-size: 13px; }
+.diner-load { margin: 0 0 8px; color: #ff2d2d; font-weight: 800; font-size: 13px; line-height: 1.35; }
+.diner-how { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+.diner-custom { margin: 6px 0 0; color: #ff2d2d; font-size: 13px; }
 .empty { text-align: center; padding: 64px 20px; border: 1px dashed var(--line); border-radius: 12px; }
 .empty p { color: var(--muted); }
 .setup-section { background: #121318; border-block: 1px solid var(--line); }

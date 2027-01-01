@@ -243,7 +243,10 @@ window.PORTKIRA = {
       "game": "bo2",
       "name": "Diner Tower",
       "mode": "Zombies",
-      "image": "assets/bo2-diner-tower.webp"
+      "image": "assets/bo2-diner-tower.webp",
+      "load": "LOAD THIS IN TRANZIT FOR CUSTOM ZOMBIE MAP!",
+      "how": "SET loads the saved TranZit map as the playable gamemode. Close Black Ops II completely, then start TranZit.",
+      "custom": "This is a custom tower map for tranzit."
     },
     {
       "game": "bo2",
@@ -609,6 +612,6 @@ window.PORTKIRA = {
   "download": {
     "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
     "size": "184.6 MB",
-    "sha256": "332c28f72fb7730c38939c374ef391fcbac0518b6997b69efdd17dc2d7012ce5"
+    "sha256": "7bfc2beab7894c16fd025bc7b02cca3bef775d1925324ba6e92bf49836d6bfd0"
   }
 };

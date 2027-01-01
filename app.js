@@ -99,6 +99,9 @@
     $("game-title").textContent = game.title;
     $("game-title").style.color = game.color;
     $("game-note").textContent = game.note;
+    const dinerBanner = active === "bo2" || active === "all";
+    $("diner-load").hidden = !dinerBanner;
+    $("diner-custom").hidden = !dinerBanner;
 
     const filtered = menus.filter(menu => {
       const g = games.find(item => item.id === menu.game);
@@ -130,10 +133,11 @@
         visual.append(element("span", "", g.id === "mwr" ? "MWR" : g.short));
       }
       const info = element("div", "card-info");
-      info.append(
-        element("h4", "", menu.name),
-        element("p", "", active === "all" ? `${g.short} · ${menu.mode}` : menu.mode)
-      );
+      info.append(element("h4", "", menu.name));
+      if (menu.load) info.append(element("p", "diner-load", menu.load));
+      info.append(element("p", "", active === "all" ? `${g.short} · ${menu.mode}` : menu.mode));
+      if (menu.how) info.append(element("p", "diner-how", menu.how));
+      if (menu.custom) info.append(element("p", "diner-custom", menu.custom));
       card.append(visual, info);
       fragment.append(card);
     }
