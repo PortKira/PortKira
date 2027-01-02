@@ -5,7 +5,7 @@ window.PORTKIRA = {
       "title": "Black Ops I",
       "short": "BO1",
       "color": "#a78bfa",
-      "note": "Choose a menu for multiplayer, zombies, or offhost play. The BO1 Host Tool controls a zombies match that is already running. Multiplayer and zombies also include the newer Black Ops I menus."
+      "note": "Choose a menu for multiplayer, zombies, or offhost play. The BO1 Host Tool controls a zombies match that is already running. Multiplayer and zombies also include the newer Black Ops I menus. These Black Ops I loaders are set for game version 1.09."
     },
     {
       "id": "bo2",
@@ -612,6 +612,6 @@ window.PORTKIRA = {
   "download": {
     "path": "https://github.com/PortKira/PortKira/releases/download/14.05/PortKira-14.05-Windows.zip",
     "size": "184.7 MB",
-    "sha256": "b4d63b51182692caea26d6550674104c5a5311ccf6a58738c0d5eb877a22d396"
+    "sha256": "2bd1fee49c5bc4ca6a0a8d62e14a4414aa79cd9955d2e4c893c267c8cef808ec"
   }
 };
